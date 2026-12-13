@@ -1,16 +1,94 @@
-# React + Vite
+# VECTOR – Enterprise Project Intelligence Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**An integrated project portfolio management and decision-support platform.**
 
-Currently, two official plugins are available:
+VECTOR is a React-based enterprise project intelligence application designed to bring project portfolio visibility, risk monitoring, scenario planning, resource allocation, governance and executive reporting into one centralized workspace.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Key Features
 
-## React Compiler
+- **Executive Overview:** Portfolio KPIs, project status and performance insights.
+- **Portfolio Universe:** Visualize and manage multiple projects.
+- **Risk Intelligence:** Track project risks, severity and mitigation status.
+- **Scenario Lab:** Explore budget, timeline and resource availability scenarios.
+- **Resource Planning:** Manage team members, workload and resource allocation.
+- **Governance:** Organize project requirements and governance activities.
+- **AI Decision Studio:** Generate rule-based strategic insights and decision briefs.
+- **Executive Reports:** Review portfolio summaries and export PDF reports.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technology Stack
 
-## Expanding the Oxlint configuration
+- React.js
+- JavaScript
+- Vite
+- CSS
+- Lucide React
+- Recharts
+- jsPDF
+- jsPDF-AutoTable
+- Browser LocalStorage
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/sakshiambulge12-bot/Vector.git
+```
+
+Navigate into the project:
+
+```bash
+cd Vector
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+## Project Architecture
+
+```text
+Vector/
+├── src/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   ├── main.jsx
+│   ├── AIDecisionStudio.jsx
+│   ├── ExecutiveReports.jsx
+│   ├── Governance.jsx
+│   ├── ResourcePlanning.jsx
+│   └── ScenarioLab.jsx
+├── index.html
+├── package.json
+├── package-lock.json
+└── vite.config.js
+```
+
+## Important Note
+
+This is a frontend portfolio project. Application data is stored locally in the browser using LocalStorage. Strategic insights are currently rule-based demonstrations rather than predictions from a connected AI model.
+
+## Future Enhancements
+
+- Backend integration using Python and FastAPI.
+- PostgreSQL database integration.
+- Authentication and role-based access.
+- Jira and Confluence integrations.
+- Advanced AI-powered portfolio analysis.
+
+## Author
+
+**Sakshi Ambulge**
+
+GitHub: [sakshiambulge12-bot](https://github.com/sakshiambulge12-bot)
